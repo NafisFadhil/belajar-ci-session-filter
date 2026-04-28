@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Beranda</title>
+</head>
+<body>
+	<a href="/produk">Produk</a>
+	<a href="/keranjang">Keranjang</a>
+
+	<?= $content ?>
+</body>
+</html>
